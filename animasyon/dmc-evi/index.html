@@ -40,7 +40,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   <header>
     <div class="brand">SED METAL</div>
     <h1>DMC Evi Tamirat Animasyonu</h1>
-    <div class="meta">Secco OS2 75 doğramalar · 5 dk 30 sn · 1920 × 1080</div>
+    <div class="meta">Secco OS2 75 doğramalar · 6 dk 7 sn · 1920 × 1080</div>
   </header>
   <video id="v" src="video.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
   <h2>Bölümler</h2>
@@ -48,18 +48,19 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
     <li><button type="button"><span class="n">1</span><span class="t">Giriş</span><span class="d">0:07</span></button></li>
     <li><button type="button"><span class="n">2</span><span class="t">Kilitler</span><span class="d">0:38</span></button></li>
     <li><button type="button"><span class="n">3</span><span class="t">Kanat sökümü</span><span class="d">0:50</span></button></li>
-    <li><button type="button"><span class="n">4</span><span class="t">Kollar</span><span class="d">0:52</span></button></li>
-    <li><button type="button"><span class="n">5</span><span class="t">Kilit mekanizması</span><span class="d">0:39</span></button></li>
-    <li><button type="button"><span class="n">6</span><span class="t">Contalar</span><span class="d">0:27</span></button></li>
-    <li><button type="button"><span class="n">7</span><span class="t">Sınırlayıcılar</span><span class="d">0:30</span></button></li>
-    <li><button type="button"><span class="n">8</span><span class="t">Kanat ayarı</span><span class="d">0:47</span></button></li>
-    <li><button type="button"><span class="n">9</span><span class="t">Dekoratif çıtalar</span><span class="d">0:24</span></button></li>
-    <li><button type="button"><span class="n">10</span><span class="t">Kapanış</span><span class="d">0:18</span></button></li>
+    <li><button type="button"><span class="n">4</span><span class="t">Cam vantuzu ile taşıma</span><span class="d">0:37</span></button></li>
+    <li><button type="button"><span class="n">5</span><span class="t">Kollar</span><span class="d">0:52</span></button></li>
+    <li><button type="button"><span class="n">6</span><span class="t">Kilit mekanizması</span><span class="d">0:39</span></button></li>
+    <li><button type="button"><span class="n">7</span><span class="t">Contalar</span><span class="d">0:27</span></button></li>
+    <li><button type="button"><span class="n">8</span><span class="t">Sınırlayıcılar</span><span class="d">0:30</span></button></li>
+    <li><button type="button"><span class="n">9</span><span class="t">Kanat ayarı</span><span class="d">0:47</span></button></li>
+    <li><button type="button"><span class="n">10</span><span class="t">Dekoratif çıtalar</span><span class="d">0:24</span></button></li>
+    <li><button type="button"><span class="n">11</span><span class="t">Kapanış</span><span class="d">0:18</span></button></li>
   </ol>
   <div class="dl"><a href="video.mp4" download="SED Metal - DMC Evi - Tamirat Animasyonu.mp4">Videoyu indir (MP4, 1920 × 1080)</a></div>
 </div>
 <script>
-const S=[0, 7.4, 45.133, 94.867, 146.867, 185.6, 212.6, 242.6, 289.233, 312.733], v=document.getElementById('v'), B=[...document.querySelectorAll('.chapters button')];
+const S=[0, 7.4, 45.133, 94.867, 132.067, 184.067, 222.8, 249.8, 279.8, 326.433, 349.933], v=document.getElementById('v'), B=[...document.querySelectorAll('.chapters button')];
 B.forEach((b,k)=>b.addEventListener('click',()=>{ v.currentTime=S[k]+0.02; const p=v.play(); if(p&&p.catch) p.catch(()=>{}); v.scrollIntoView({block:'nearest',behavior:'smooth'}); }));
 v.addEventListener('timeupdate',()=>{ let i=0; for(let k=0;k<S.length;k++) if(v.currentTime>=S[k]-0.01) i=k; B.forEach((b,k)=>b.setAttribute('aria-current',k===i?'true':'false')); });
 </script>
