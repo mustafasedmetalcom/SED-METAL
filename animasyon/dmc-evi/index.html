@@ -40,7 +40,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   <header>
     <div class="brand">SED METAL</div>
     <h1>DMC Evi Tamirat Animasyonu</h1>
-    <div class="meta">Secco OS2 75 doğramalar · 6 dk 7 sn · 1920 × 1080</div>
+    <div class="meta">Secco OS2 75 doğramalar · 5 dk 45 sn · 1920 × 1080</div>
   </header>
   <video id="v" src="video.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
   <h2>Bölümler</h2>
@@ -48,7 +48,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
     <li><button type="button"><span class="n">1</span><span class="t">Giriş</span><span class="d">0:07</span></button></li>
     <li><button type="button"><span class="n">2</span><span class="t">Kilitler</span><span class="d">0:38</span></button></li>
     <li><button type="button"><span class="n">3</span><span class="t">Kanat sökümü</span><span class="d">0:50</span></button></li>
-    <li><button type="button"><span class="n">4</span><span class="t">Cam vantuzu ile taşıma</span><span class="d">0:37</span></button></li>
+    <li><button type="button"><span class="n">4</span><span class="t">Cam vantuzu ile taşıma</span><span class="d">0:14</span></button></li>
     <li><button type="button"><span class="n">5</span><span class="t">Kollar</span><span class="d">0:52</span></button></li>
     <li><button type="button"><span class="n">6</span><span class="t">Kilit mekanizması</span><span class="d">0:39</span></button></li>
     <li><button type="button"><span class="n">7</span><span class="t">Contalar</span><span class="d">0:27</span></button></li>
@@ -60,7 +60,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
   <div class="dl"><a href="video.mp4" download="SED Metal - DMC Evi - Tamirat Animasyonu.mp4">Videoyu indir (MP4, 1920 × 1080)</a></div>
 </div>
 <script>
-const S=[0, 7.4, 45.133, 94.867, 132.067, 184.067, 222.8, 249.8, 279.8, 326.433, 349.933], v=document.getElementById('v'), B=[...document.querySelectorAll('.chapters button')];
+const S=[0, 7.4, 45.133, 94.867, 109.367, 161.367, 200.1, 227.1, 257.1, 303.733, 327.233], v=document.getElementById('v'), B=[...document.querySelectorAll('.chapters button')];
 B.forEach((b,k)=>b.addEventListener('click',()=>{ v.currentTime=S[k]+0.02; const p=v.play(); if(p&&p.catch) p.catch(()=>{}); v.scrollIntoView({block:'nearest',behavior:'smooth'}); }));
 v.addEventListener('timeupdate',()=>{ let i=0; for(let k=0;k<S.length;k++) if(v.currentTime>=S[k]-0.01) i=k; B.forEach((b,k)=>b.setAttribute('aria-current',k===i?'true':'false')); });
 </script>
